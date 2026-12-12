@@ -1,4 +1,4 @@
-# Document de cadrage — Qu'est-ce qui fait gagner une partie de League of Legends chez les pros ?
+# Qu'est-ce qui fait gagner une partie de League of Legends chez les pros ?
 
 *Visualisation interactive de données · Université Lyon 1 · M2 · 2026–2027*<br>
 *Groupe n° 13 : Jawhar Marzougui, Wajdi Hamdoun, Mostafa Harmoush*<br>
