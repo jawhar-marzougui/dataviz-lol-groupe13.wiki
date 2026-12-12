@@ -88,7 +88,7 @@ League of Legends est le jeu le plus suivi de l'esport : une partie professionne
 
 ## 6. Esquisses initiales
 
-<img width="1800" height="1500" alt="Esquisse-vues-groupe13" src="https://github.com/user-attachments/assets/218d22dd-81ec-490d-8c9b-07f72f851997" />
+<img width="900" alt="Esquisse-vues-groupe13" src="https://github.com/user-attachments/assets/218d22dd-81ec-490d-8c9b-07f72f851997" />
 
 **Encodages visuels envisagés :**
 - **Vue 1** (tâche 1) : courbes du taux de victoire selon l'écart d'or, réparti en tranches de 1 000 or. Position = taux de victoire, une couleur par ligue, ligne de référence à 50 %. Un curseur choisit la minute (10/15/20/25) et une transition animée montre la courbe qui se raidit au fil de la partie.
