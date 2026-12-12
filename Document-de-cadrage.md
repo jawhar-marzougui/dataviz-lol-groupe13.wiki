@@ -1,8 +1,8 @@
 # Document de cadrage — Qu'est-ce qui fait gagner une partie de League of Legends chez les pros ?
 
-*Visualisation interactive de données · Université Lyon 1 · M2 · 2026–2027*
-*Groupe n° 13 : Jawhar Marzougui, Wajdi Hamdoun, Mostafa Harmoush*
-*Dépôt : [\[lien GitHub\]](https://github.com/jawhar-marzougui/dataviz-lol-groupe13) · Site : [\[lien GitHub Pages\]](https://jawhar-marzougui.github.io/dataviz-lol-groupe13/)*
+*Visualisation interactive de données · Université Lyon 1 · M2 · 2026–2027*<br>
+*Groupe n° 13 : Jawhar Marzougui, Wajdi Hamdoun, Mostafa Harmoush*<br>
+*Dépôt : [GitHub](https://github.com/jawhar-marzougui/dataviz-lol-groupe13) · Site : [GitHub Pages](https://jawhar-marzougui.github.io/dataviz-lol-groupe13/)*
 
 ---
 
@@ -94,7 +94,7 @@ League of Legends est le jeu le plus suivi de l'esport : une partie professionne
 - **Vue 1** (tâche 1) : courbes du taux de victoire selon l'écart d'or, réparti en tranches de 1 000 or. Position = taux de victoire, une couleur par ligue, ligne de référence à 50 %. Un curseur choisit la minute (10/15/20/25) et une transition animée montre la courbe qui se raidit au fil de la partie.
 - **Vue 2** (tâche 2) : barres horizontales triées par taux de victoire de l'équipe qui obtient l'objectif, avec intervalle de confiance. Le choix d'une ligue réordonne les barres avec une transition. Un bouton « à écart d'or égal » ne garde que les parties serrées à 15 min (±1 000 or), pour isoler l'effet de l'objectif.
 - **Vue 3** (tâche 3) : nuage de points des parties (une partie = un point), couleur = victoire ou défaite, quadrant des remontées surligné, détails au survol (équipes, draft des deux équipes avec icônes des champions, objectifs pris). Une sélection au lasso ou au pinceau met à jour la vue 2 pour montrer quels objectifs les équipes en remontée ont pris.
-- **Vue 4 — Draft et objets** (tâche complémentaire) : grille d'icônes de champions, taille = nombre de picks et bans, couleur = taux de victoire (échelle divergente centrée sur 50 %), regroupement par classe. Au clic sur un champion : son taux de victoire selon l'écart d'or à 15 min et ses objets les plus achetés. Une sélection de parties dans la vue 3 met à jour la grille (par exemple, les champions des équipes qui remontent).
+- **Vue 4** Draft et objets: grille d'icônes de champions, taille = nombre de picks et bans, couleur = taux de victoire (échelle divergente centrée sur 50 %), regroupement par classe. Au clic sur un champion : son taux de victoire selon l'écart d'or à 15 min et ses objets les plus achetés. Une sélection de parties dans la vue 3 met à jour la grille (par exemple, les champions des équipes qui remontent).
 - **Liens entre vues :** les filtres globaux (ligue, année, côté) s'appliquent à toutes les vues, et une sélection dans une vue met en évidence les mêmes parties dans les autres.
 
 **Priorités :** les vues 1 à 3 forment le cœur du projet. La vue 4 est développée ensuite ; si le temps manque, elle se limite aux champions et aux bans, sans les objets.
