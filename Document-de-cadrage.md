@@ -14,17 +14,17 @@ League of Legends est le jeu le plus suivi de l'esport : une partie professionne
 
 ## 2. Public cible et tâches
 
-**Public principal :** les spectateurs d'esport réguliers (fans des ligues LEC, LCK, LPL…) qui connaissent le jeu et veulent dépasser les idées reçues des commentateurs. **Public secondaire :** analystes amateurs et équipes semi-professionnelles qui préparent leurs matchs.
+**Public principal :** les spectateurs d'esport réguliers (fans des ligues LEC, LCK, LPL…) qui connaissent le jeu et veulent dépasser les idées reçues des commentateurs. <br>
+**Public secondaire :** analystes amateurs et équipes semi-professionnelles qui préparent leurs matchs.
 
-**Trois tâches que la visualisation permettra d'effectuer :**
+**Quatre tâches que la visualisation permettra d'effectuer :**
 
 1. **Mesurer à partir de quel écart d'or une partie devient « jouée ».** Exemple : « avec 3 000 pièces d'or d'avance à 15 minutes, quel est le taux de victoire, et est-il le même en LCK et en LEC ? »
 2. **Comparer l'impact des objectifs neutres sur la victoire.** Exemple : « parmi le premier sang, la première tour, le premier dragon, les larves du Néant, le premier héraut, Atakhan, le premier Baron et l'âme du dragon, lequel est le plus associé à la victoire, y compris quand les deux équipes étaient à égalité d'or à 15 minutes ? »
 3. **Identifier les parties où l'équipe en retard renverse la situation et ce qui les distingue.** Exemple : « dans quelle ligue les remontées sont-elles les plus fréquentes, et quels objectifs l'équipe en retard a-t-elle pris pour revenir ? »
+4. **le rôle de la draft et des objets :** repérer les champions et les objets associés à la victoire. Exemple : « quels sont les champions les plus choisis ou bannis en LCK cette saison, et lesquels gagnent le plus souvent ? », ou « les équipes qui remontent jouent-elles plutôt des champions de fin de partie ? ».
 
-**Tâche complémentaire — le rôle de la draft et des objets :** repérer les champions et les objets associés à la victoire. Exemple : « quels sont les champions les plus choisis ou bannis en LCK cette saison, et lesquels gagnent le plus souvent ? », ou « les équipes qui remontent jouent-elles plutôt des champions de fin de partie ? ».
-
-**Pourquoi ces tâches :** elles correspondent aux trois questions que se pose un spectateur pendant un match : *qui mène et est-ce suffisant ?* (tâche 1), *quel objectif faut-il prendre ?* (tâche 2), *la partie peut-elle encore basculer ?* (tâche 3). La tâche complémentaire répond à une quatrième question, celle de la préparation du match : *quels champions et quels objets choisir ?* Elles s'appuient sur des colonnes disponibles et fiables dans nos données. Enfin, elles appellent trois vues différentes (temporelle, comparative, exploration de cas), ce qui justifie une visualisation interactive plutôt qu'un simple tableau.
+**Pourquoi ces tâches :** elles correspondent aux trois questions que se pose un spectateur pendant un match : *qui mène et est-ce suffisant ?* (tâche 1), *quel objectif faut-il prendre ?* (tâche 2), *la partie peut-elle encore basculer ?* (tâche 3). La tâche 4 répond à une quatrième question, celle de la préparation du match : *quels champions et quels objets choisir ?* Elles s'appuient sur des colonnes disponibles et fiables dans nos données. Enfin, elles appellent quatre vues différentes (temporelle, comparative, exploration de cas, draft), ce qui justifie une visualisation interactive plutôt qu'un simple tableau.
 
 ## 3. Sources de données
 
@@ -97,6 +97,6 @@ League of Legends est le jeu le plus suivi de l'esport : une partie professionne
 - **Vue 4** Draft et objets: grille d'icônes de champions, taille = nombre de picks et bans, couleur = taux de victoire (échelle divergente centrée sur 50 %), regroupement par classe. Au clic sur un champion : son taux de victoire selon l'écart d'or à 15 min et ses objets les plus achetés. Une sélection de parties dans la vue 3 met à jour la grille (par exemple, les champions des équipes qui remontent).
 - **Liens entre vues :** les filtres globaux (ligue, année, côté) s'appliquent à toutes les vues, et une sélection dans une vue met en évidence les mêmes parties dans les autres.
 
-**Priorités :** les vues 1 à 3 forment le cœur du projet. La vue 4 est développée ensuite ; si le temps manque, elle se limite aux champions et aux bans, sans les objets.
+**Priorités :** les quatre vues forment le cœur du projet. Pour la vue 4, si la récupération des objets Leaguepedia pose problème, elle se limite aux champions et aux bans.
 
 ---
