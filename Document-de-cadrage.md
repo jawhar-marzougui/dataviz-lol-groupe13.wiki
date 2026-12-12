@@ -36,8 +36,6 @@ League of Legends est le jeu le plus suivi de l'esport : une partie professionne
 
 **Fusion :** la base est Oracle's Elixir (lignes « équipe »), enrichie des icônes et classes Data Dragon (jointure sur le nom du champion ou de l'objet) et des objets de fin de partie issus de Leaguepedia (jointure sur ligue, date, équipes et joueur). Les **champions et les bans** viennent directement d'Oracle's Elixir (colonnes `champion`, `ban1` à `ban5`, lignes « joueur »).
 
-**Périmètre retenu :** saisons 2023 à 2025 (et 2026 si le fichier est complet), en priorité les ligues majeures (LCK, LPL, LEC, LCS/LTA) et les compétitions internationales (MSI, Worlds). Nous filtrons sur `datacompleteness = complete` pour les vues qui utilisent les écarts d'or.
-
 **Pré-traitement (Python / pandas) :** garder les lignes équipe pour les vues 1 à 3 et les lignes joueur pour la vue draft, supprimer les colonnes inutiles, calculer les variables dérivées (avance ou retard à 15 min, remontée = retard ≥ 1 500 or à 15 min puis victoire), et exporter des fichiers JSON/CSV agrégés et légers chargés par D3.
 
 **Plan de secours :**
